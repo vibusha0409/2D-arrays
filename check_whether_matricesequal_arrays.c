@@ -2,7 +2,7 @@
 
 int main()
 {
-    int a[10][10], b[10][10];
+    int a[][], b[][];
     int r, c, i, j;
     int flag = 1;
 
