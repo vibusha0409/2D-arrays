@@ -1,3 +1,7 @@
+A scalar matrix (spelled scalar) is a special type of diagonal matrix where all elements on the main diagonal are equal to the exact same constant value, and every element outside the main diagonal is zero.
+
+Examples
+
 #include <stdio.h>
 
 int main()
