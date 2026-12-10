@@ -29,7 +29,7 @@ int main()
         {
             for(j = 0; j < c; j++)
             {
-                if(i != j && a[i][j] != 0)
+                if(i != j && a[i][j] != 0)this statement means when i is not equal to j ,if that element is not equal to 0 then set flag as 0..........
                 {
                     flag = 0;
                     break;
