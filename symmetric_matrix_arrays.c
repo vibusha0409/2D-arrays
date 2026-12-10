@@ -1,3 +1,7 @@
+
+A symmetric matrix is a square matrix that is equal to its own transpose (\(A = A^T\)). In simple terms, the matrix looks identical when flipped across its main diagonal, meaning the element at row i, column j is always equal to the element at row j, column i (\(a_{ij} = a_{ji}\)).
+
+Examples
 #include <stdio.h>
 
 int main()
